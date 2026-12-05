@@ -25,27 +25,7 @@ go build -o homeproxy .
 go test -count=1 ./...
 ```
 
-## Agent skills
+## Docs
 
-Two skills are mandatory. Load them before the first action of every task; they are not optional
-reading:
-
-- `dev-flow` — decides the lane and the record. No task starts without it.
-- `miso` — the framework contract. Load it before reading or changing configuration, bootstrap,
-  middleware, or logging code.
-
-### Issue tracker
-
-Issues and specs live as local markdown under `.scratch/`. See `docs/agents/issue-tracker.md`.
-
-### Triage labels
-
-Default five-role vocabulary. See `docs/agents/triage-labels.md`.
-
-### Domain docs
-
-Single-context: root `GLOSSARY.md` + `docs/adr/`. See `docs/agents/domain.md`.
-
-### Code review
-
-Read before writing and when reviewing code. See `docs/agents/code-review.md`.
+Configuration reference: `doc/config.md`, generated from the `misoconfig-*` annotations and never
+hand-edited.
